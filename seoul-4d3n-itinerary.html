@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>2026 首爾 4天3夜行程規劃｜乙支路高爺酒店</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- 可換成你喜歡的字體 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-gradient: linear-gradient(135deg, #0f172a, #020617);
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.16);
+      --accent-strong: #06b6d4;
+      --card-bg: rgba(15, 23, 42, 0.96);
+      --card-border: rgba(148, 163, 184, 0.25);
+      --text-main: #e5e7eb;
+      --text-muted: #9ca3af;
+      --chip-bg: rgba(15, 23, 42, 0.9);
+      --danger: #f97373;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.8);
+      --radius-lg: 18px;
+      --radius-xl: 26px;
+      --transition-fast: 0.18s ease-out;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Noto Sans TC", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0, #020617 55%);
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 1200px;
+      background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 55%),
+                  radial-gradient(circle at bottom right, rgba(129, 140, 248, 0.18), transparent 50%),
+                  #020617;
+      border-radius: 32px;
+      padding: 24px 24px 28px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .app-shell::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(248, 250, 252, 0.05), transparent 55%) ,
+        radial-gradient(circle at 90% 100%, rgba(15, 23, 42, 0.9), transparent 60%);
+      pointer-events: none;
+      mix-blend-mode: soft-light;
+    }
+
+    .app-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .title-block h1 {
+      font-size: 24px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #f9fafb;
+      margin: 0 0 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .title-pill {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      color: var(--text-muted);
+    }
+
+    .title-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      color: #e5e7eb;
+    }
+
+    .badge span.emoji {
+      font-size: 15px;
+    }
+
+    .config-panel {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+      font-size: 13px;
+      background: rgba(15, 23, 42, 0.82);
+      border-radius: 999px;
+      padding: 6px 10px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+    }
+
+    .config-panel label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .config-panel input[type="number"] {
+      width: 64px;
+      padding: 4px 6px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background: rgba(15, 23, 42, 0.9);
+      color: #e5e7eb;
+      font-size: 13px;
+    }
+
+    .config-badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px dashed rgba(148, 163, 184, 0.6);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Layout */
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+      gap: 18px;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 880px) {
+      .layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    /* Day list */
+    .day-list {
+      background: rgba(15, 23, 42, 0.94);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--card-border);
+      padding: 12px;
+      backdrop-filter: blur(16px);
+    }
+
+    .day-list-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      padding: 0 4px 4px;
+    }
+
+    .day-list-header span {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .day-list-header strong {
+      font-size: 13px;
+      color: #f9fafb;
+    }
+
+    .day-tabs {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .day-tab {
+      border-radius: 16px;
+      padding: 10px 10px 9px;
+      background: radial-gradient(circle at 0 0, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.96));
+      border: 1px solid rgba(55, 65, 81, 0.75);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      cursor: pointer;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .day-tab::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.2), transparent 50%);
+      opacity: 0;
+      transition: opacity var(--transition-fast);
+      pointer-events: none;
+    }
+
+    .day-tab:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.75);
+      border-color: rgba(148, 163, 184, 0.85);
+    }
+
+    .day-tab:hover::before {
+      opacity: 1;
+    }
+
+    .day-tab.active {
+      border-color: var(--accent-strong);
+      background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.28), rgba(15, 23, 42, 0.98));
+      box-shadow: 0 18px 45px rgba(8, 47, 73, 0.95);
+      transform: translateY(-1px);
+    }
+
+    .day-line1 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 13px;
+    }
+
+    .day-line1 strong {
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 11px;
+      color: #cbd5f5;
+    }
+
+    .day-line1 span.date {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .day-line2 {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      color: #e5e7eb;
+    }
+
+    .mini-chip {
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.55);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .day-budget {
+      margin-top: 6px;
+      font-size: 11px;
+      color: var(--accent);
+      display: flex;
+      justify-content: space-between;
+      gap: 4px;
+    }
+
+    /* Day detail */
+    .day-detail {
+      background: rgba(15, 23, 42, 0.96);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--card-border);
+      padding: 14px 16px 16px;
+      backdrop-filter: blur(20px);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-height: 320px;
+    }
+
+    .day-detail-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 1px solid rgba(55, 65, 81, 0.7);
+      padding-bottom: 8px;
+    }
+
+    .day-detail-title {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .day-detail-title h2 {
+      font-size: 16px;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .day-detail-title h2 span.badge-day {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      color: var(--text-muted);
+    }
+
+    .day-detail-title .subtitle {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .day-budget-chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      justify-content: flex-end;
+    }
+
+    .budget-chip {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .budget-chip strong {
+      color: #e5e7eb;
+      font-weight: 500;
+    }
+
+    .budget-chip span.emoji {
+      font-size: 14px;
+    }
+
+    /* Timeline */
+    .timeline {
+      margin-top: 6px;
+      position: relative;
+      padding-left: 18px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 8px;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background: linear-gradient(to bottom, rgba(148, 163, 184, 0.25), rgba(148, 163, 184, 0.05));
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 10px;
+      padding-left: 10px;
+      cursor: pointer;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -14px;
+      top: 10px;
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 0 0 5px rgba(56, 189, 248, 0.18);
+    }
+
+    .timeline-card {
+      border-radius: var(--radius-lg);
+      padding: 8px 9px 7px;
+      background: radial-gradient(circle at 0 0, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 1));
+      border: 1px solid rgba(55, 65, 81, 0.85);
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.85);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
+    }
+
+    .timeline-item:hover .timeline-card {
+      transform: translateY(-1px);
+      border-color: rgba(148, 163, 184, 0.9);
+      box-shadow: 0 14px 32px rgba(15, 23, 42, 0.9);
+    }
+
+    .timeline-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .time-title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .time-label {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .timeline-title {
+      font-size: 13px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .timeline-title span.emoji {
+      font-size: 16px;
+    }
+
+    .timeline-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      align-items: flex-end;
+      font-size: 11px;
+    }
+
+    .tag {
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      color: var(--text-muted);
+    }
+
+    .cost-label {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .timeline-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.2s ease-out, opacity 0.15s ease-out;
+      opacity: 0;
+      padding-top: 0;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .timeline-item.expanded .timeline-body {
+      max-height: 220px;
+      opacity: 1;
+      padding-top: 6px;
+    }
+
+    .timeline-body p {
+      margin: 0 0 4px;
+    }
+
+    .timeline-body .hint {
+      font-size: 11px;
+      opacity: 0.9;
+    }
+
+    .timeline-footer {
+      margin-top: 3px;
+      font-size: 11px;
+      color: rgba(156, 163, 175, 0.9);
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .timeline-footer span.transport {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .timeline-footer span.transport::before {
+      content: "🚉";
+    }
+
+    .timeline-footer span.meal::before {
+      content: "🍽️";
+    }
+
+    /* Summary block */
+    .summary {
+      margin-top: 16px;
+      background: rgba(15, 23, 42, 0.96);
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      padding: 12px 14px 12px;
+      font-size: 13px;
+    }
+
+    .summary-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .summary-header h3 {
+      margin: 0;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .summary-toggle {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .summary-body {
+      margin-top: 8px;
+      display: none;
+    }
+
+    .summary.open .summary-body {
+      display: block;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+
+    .summary-card {
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid rgba(148, 163, 184, 0.55);
+      padding: 8px 9px;
+      font-size: 12px;
+    }
+
+    .summary-card h4 {
+      margin: 0 0 6px;
+      font-size: 13px;
+    }
+
+    .summary-card ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .summary-card li {
+      margin-bottom: 3px;
+    }
+
+    .summary-highlight {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--accent-strong);
+    }
+
+    /* Small utility */
+    .pill-soft {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.65);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    a {
+      color: var(--accent-strong);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+<div class="app-shell">
+  <div class="app-inner">
+    <header>
+      <div class="title-block">
+        <div class="title-pill">SEOUL · 4D3N ITINERARY</div>
+        <h1>首爾 4天3夜 · 乙支路高爺酒店</h1>
+        <div class="title-sub">
+          <span class="badge"><span class="emoji">📅</span>2026/09/13 – 09/16</span>
+          <span class="badge"><span class="emoji">👨‍👩‍👧</span>6 大 1 小</span>
+          <span class="badge"><span class="emoji">📍</span>乙支路・明洞・弘大・景福宮</span>
+        </div>
+      </div>
+
+      <div class="config-panel">
+        <label>
+          同行人數
+          <input type="number" id="travelerCount" min="1" value="7" />
+        </label>
+        <span class="config-badge">變更人數後，預估總費用會即時更新</span>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="day-list">
+        <div class="day-list-header">
+          <span>行程總覽</span>
+          <strong id="overallBudgetLabel">預估費用載入中…</strong>
+        </div>
+        <div id="dayTabs" class="day-tabs"></div>
+      </aside>
+
+      <section class="day-detail">
+        <div class="day-detail-header">
+          <div class="day-detail-title">
+            <h2>
+              <span class="badge-day">DAY 01</span>
+              <span id="dayTitle">抵達首爾 · 明洞散步</span>
+            </h2>
+            <div id="daySubtitle" class="subtitle">航班抵達、乙支路入住，傍晚輕鬆晃晃明洞。</div>
+          </div>
+          <div class="day-budget-chip-group">
+            <div class="budget-chip">
+              <span class="emoji">💳</span>
+              <span>每人：約 <strong id="budgetPerPerson"></strong></span>
+            </div>
+            <div class="budget-chip">
+              <span class="emoji">👨‍👩‍👧</span>
+              <span>全團：約 <strong id="budgetForGroup"></strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div id="timeline" class="timeline"></div>
+      </section>
+    </div>
+
+    <!-- 總整理區塊 -->
+    <section class="summary" id="summaryBlock">
+      <div class="summary-header">
+        <h3>總整理 · 交通 / 美食 / 小提醒</h3>
+        <div class="summary-toggle">
+          <span id="summaryToggleLabel">展開</span>
+          <span>▼</span>
+        </div>
+      </div>
+      <div class="summary-body">
+        <div class="summary-grid">
+          <div class="summary-card">
+            <h4>交通建議</h4>
+            <ul>
+              <li>機場 ↔ 市區建議搭機場巴士（6001 / 6015），不用拉著行李上下樓梯。</li>
+              <li>市區移動以地鐵 + 步行為主，搭配 T-money 交通卡最方便。</li>
+              <li>帶小朋友時，行程可依狀況彈性刪減、改成附近咖啡店休息。</li>
+            </ul>
+          </div>
+          <div class="summary-card">
+            <h4>美食與餐廳類型</h4>
+            <ul>
+              <li>明洞 / 乙支路：烤肉、部隊鍋、辣炒雞排、路邊攤小吃選擇多。</li>
+              <li>景福宮周邊：傳統韓式定食、蔘雞湯、韓屋風格餐廳。</li>
+              <li>弘大：年輕人餐廳、咖啡店、炸雞啤酒、甜點店密度高。</li>
+            </ul>
+          </div>
+          <div class="summary-card">
+            <h4>行程節奏 & 建議</h4>
+            <ul>
+              <li>第 1 天以「抵達 + 適應」為主，不排太硬的行程。</li>
+              <li>第 2 天文化路線（宮殿 + 韓屋 + 仁寺洞），適合拍照與慢走。</li>
+              <li>第 3 天都市景觀 + 弘大逛街，晚上可再加碼明洞夜逛。</li>
+              <li>第 4 天留時間退房、最後採買，不用趕得太累。</li>
+            </ul>
+          </div>
+          <div class="summary-card">
+            <h4>預算小結</h4>
+            <p id="summaryBudgetText"></p>
+            <p class="summary-highlight">※ 以上為粗估，不含購物與機票；實際金額請以現場為準。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div style="margin-top:8px; font-size:11px; color:#6b7280;">
+      <span class="pill-soft">修改行程方式：只要調整下方 JavaScript 中的 <code>itineraryData</code> 陣列，畫面就會自動依資料重繪。</span>
+    </div>
+  </div>
+</div>
+
+<script>
+  // 匯率（粗估）：1 KRW ≈ 0.021 TWD
+  const KRW_TO_TWD = 0.021;
+
+  // 🔧 行程資料：之後想新增 / 修改行程，只要改這個陣列即可
+  const itineraryData = [
+    {
+      id: "day1",
+      dayNumber: 1,
+      dateLabel: "9/13（六）",
+      title: "抵達首爾 · 明洞 / 乙支路散步",
+      mood: ["抵達首日", "輕鬆散步"],
+      summary: "上午搭機抵達，入住乙支路高爺酒店，傍晚到明洞與乙支路周邊覓食、逛街。",
+      items: [
+        {
+          time: "上午",
+          title: "台灣 → 仁川國際機場",
+          emoji: "✈️",
+          type: "transport",
+          tag: "國際航班",
+          description: "從台灣出發的早班機，建議預先線上 Check-in，抵達後依指示前往入境及行李轉盤。",
+          transportNote: "依航空公司為主，可善用機場捷運或巴士指示牌。",
+          costPerPerson: 0
+        },
+        {
+          time: "13:30–14:30",
+          title: "通關、領行李 & 購買 T-money 卡",
+          emoji: "🪪",
+          type: "setup",
+          tag: "入境 + 交通卡",
+          description: "完成入境、領行李後，在機場大廳便利商店或服務台購買 T-money / Cashbee，再先儲值。",
+          hint: "建議每人先儲值約 20,000₩，之後可視情況再加值。",
+          costPerPerson: 5000
+        },
+        {
+          time: "14:30–16:00",
+          title: "機場巴士前往乙支路高爺酒店附近",
+          emoji: "🚌",
+          type: "transport",
+          tag: "機場巴士",
+          description: "搭乘機場巴士 6001 或 6015 前往明洞 / 乙支路一帶，下車後步行至飯店。",
+          transportNote: "巴士上可放大件行李，對於 6 大 1 小的團體相對輕鬆。",
+          costPerPerson: 17000
+        },
+        {
+          time: "16:00–17:30",
+          title: "飯店 Check-in & 休息",
+          emoji: "🛎️",
+          type: "free",
+          tag: "飯店",
+          description: "辦理入住、分配房間，稍作整理與休息，適應當地天氣與環境。",
+          hint: "可順便在櫃檯拿地圖或詢問附近餐廳、便利商店位置。",
+          costPerPerson: 0
+        },
+        {
+          time: "17:30–19:30",
+          title: "明洞 / 乙支路晚餐 & 逛街",
+          emoji: "🍲",
+          type: "meal",
+          tag: "韓式料理 / 烤肉",
+          description: "到明洞或乙支路附近尋找烤肉、部隊鍋、辣炒雞排等餐廳，第一晚好好吃一頓。",
+          mealNote: "熱門店家可能需要排隊，建議避開熱門尖峰時間或提早用餐。",
+          placeName: "Wangbijib Myeongdong Main Store（王妃家 明洞本店）",
+          mapUrl: "https://maps.google.com/?q=Wangbijib+Myeongdong+Main+Store+26+Myeongdong+8ga-gil,+Jung-gu,+Seoul",
+          costPerPerson: 22000
+        },
+        {
+          time: "19:30–21:30",
+          title: "明洞街頭小吃 / 咖啡店 / 便利商店",
+          emoji: "🌃",
+          type: "free",
+          tag: "夜逛",
+          description: "飯後逛逛街頭、買護膚品與零食，小朋友也可以吃簡單甜點。",
+          hint: "記得留意體力，隔天還有完整行程，晚上不要逛太晚。",
+          placeName: "Myeongdong Night Market（明洞夜市）",
+          mapUrl: "https://maps.google.com/?q=Myeongdong+Night+Market+Seoul",
+          costPerPerson: 6000
+        }
+      ]
+    },
+    {
+      id: "day2",
+      dayNumber: 2,
+      dateLabel: "9/14（日）",
+      title: "景福宮 · 北村韓屋村 · 仁寺洞",
+      mood: ["韓式文化", "拍照景點"],
+      summary: "穿韓服逛景福宮，接著走北村韓屋村與仁寺洞老街，感受傳統與文青氣氛。",
+      items: [
+        {
+          time: "08:00–09:00",
+          title: "早餐（飯店周邊）",
+          emoji: "🥐",
+          type: "meal",
+          tag: "早餐",
+          description: "飯店附近早餐店或飯店內用餐，簡單用餐後準備出門。",
+          mealNote: "建議吃得飽一點，上午走路行程較多。",
+          costPerPerson: 9000
+        },
+        {
+          time: "09:00–09:30",
+          title: "搭地鐵前往景福宮站",
+          emoji: "🚇",
+          type: "transport",
+          tag: "地鐵",
+          description: "從乙支路 / 忠武路站搭乘地鐵前往景福宮站，依指示從出口步行進入。",
+          transportNote: "刷 T-money，可省去買單程票的時間。",
+          costPerPerson: 1550
+        },
+        {
+          time: "09:30–12:00",
+          title: "景福宮參觀 & 韓服體驗",
+          emoji: "🏯",
+          type: "sightseeing",
+          tag: "宮殿",
+          description: "可選擇在附近租韓服，再進入景福宮拍照；穿韓服進入多數宮殿有免費或折扣優惠。",
+          hint: "拍照時注意腳步與樓梯安全，小朋友可選輕便款式韓服。",
+          costPerPerson: 3000
+        },
+        {
+          time: "12:00–13:00",
+          title: "午餐（景福宮周邊）",
+          emoji: "🍲",
+          type: "meal",
+          tag: "韓式定食 / 蔘雞湯",
+          description: "附近有許多傳統韓餐、蔘雞湯與定食餐廳，可依當日人潮挑選。",
+          mealNote: "可選擇較寬敞的餐廳，對 6 大 1 小較方便。",
+          placeName: "Tosokchon Samgyetang（토속촌 삼계탕）",
+          mapUrl: "https://maps.google.com/?q=Tosokchon+Samgyetang+5+Jahamun-ro+5-gil+Jongno-gu+Seoul",
+          costPerPerson: 13000
+        },
+        {
+          time: "13:00–15:00",
+          title: "北村韓屋村散步",
+          emoji: "🏘️",
+          type: "sightseeing",
+          tag: "老街散步",
+          description: "沿著坡道緩慢走訪韓屋巷弄，是非常適合拍家庭合照的區域。",
+          hint: "部分區域為住家，記得放低音量，不要打擾居民生活。",
+          costPerPerson: 0
+        },
+        {
+          time: "15:00–17:00",
+          title: "仁寺洞（Insadong）逛街 & 傳統茶館",
+          emoji: "🍵",
+          type: "sightseeing",
+          tag: "文青老街",
+          description: "可以逛手工藝品店、畫廊與茶館，買小紀念品與伴手禮。",
+          mealNote: "建議找一間傳統茶館坐下來喝茶、吃點心休息腳力。",
+          placeName: "Jeontong Dawon Traditional Tea Garden（傳統茶院 전통다원）",
+          mapUrl: "https://maps.google.com/?q=Jeontong+Dawon+11-4+Insadong+10-gil+Jongno-gu+Seoul",
+          costPerPerson: 7000
+        },
+        {
+          time: "17:00–18:30",
+          title: "回飯店休息",
+          emoji: "🚇",
+          type: "transport",
+          tag: "地鐵返回",
+          description: "搭地鐵回乙支路 / 忠武路站，回飯店整理休息。",
+          costPerPerson: 1550
+        },
+        {
+          time: "18:30–20:00",
+          title: "晚餐（明洞 / 乙支路）",
+          emoji: "🍖",
+          type: "meal",
+          tag: "烤肉 / 部隊鍋",
+          description: "可選擇烤肉、部隊鍋或辣炒雞排，當天看大家體力再決定餐廳。",
+          costPerPerson: 22000
+        },
+        {
+          time: "20:00–22:00",
+          title: "明洞夜逛 & 小點心",
+          emoji: "🛍️",
+          type: "free",
+          tag: "夜逛",
+          description: "可補買護膚品、伴手禮，再回飯店休息。",
+          costPerPerson: 5000
+        }
+      ]
+    },
+    {
+      id: "day3",
+      dayNumber: 3,
+      dateLabel: "9/15（一）",
+      title: "南山首爾塔 · 弘大逛街",
+      mood: ["市景夜景", "年輕氛圍"],
+      summary: "白天上南山首爾塔看市景，下午前往弘大感受年輕街頭文化與咖啡店。",
+      items: [
+        {
+          time: "08:00–09:00",
+          title: "早餐（飯店周邊）",
+          emoji: "🥪",
+          type: "meal",
+          tag: "早餐",
+          description: "簡單用餐後準備出門。",
+          costPerPerson: 9000
+        },
+        {
+          time: "09:00–11:00",
+          title: "前往南山 & 搭乘纜車 / 公車",
+          emoji: "🚡",
+          type: "transport",
+          tag: "南山交通",
+          description: "從明洞 / 忠武路附近搭公車或步行／纜車上山，依同行者體力選擇方式。",
+          transportNote: "有長輩或小孩時，建議搭纜車或公車，減少步行爬坡。",
+          costPerPerson: 2000
+        },
+        {
+          time: "11:00–13:00",
+          title: "N 首爾塔 · 市景 / 展望台",
+          emoji: "🗼",
+          type: "sightseeing",
+          tag: "觀景台",
+          description: "從展望台俯瞰整個首爾，可拍愛心鎖與全景照片。",
+          hint: "塔內也有簡單餐飲與紀念品店，可視預算選擇。",
+          costPerPerson: 13000
+        },
+        {
+          time: "13:00–14:00",
+          title: "午餐（南山附近或明洞）",
+          emoji: "🍜",
+          type: "meal",
+          tag: "午餐",
+          description: "可在塔下或回明洞附近用餐。",
+          placeName: "Myeongdong Kyoja Main Store（明洞餃子 本店）",
+          mapUrl: "https://maps.google.com/?q=Myeongdong+Kyoja+Main+Store+29+Myeongdong+10-gil+Jung-gu+Seoul",
+          costPerPerson: 12000
+        },
+        {
+          time: "14:00–17:00",
+          title: "弘大（Hongdae）逛街",
+          emoji: "🎵",
+          type: "sightseeing",
+          tag: "年輕街區",
+          description: "感受街頭藝人、潮流小店與咖啡廳；也可安排親子友善咖啡廳。",
+          transportNote: "從明洞 / 乙支路搭地鐵前往弘大入口站。",
+          costPerPerson: 1800
+        },
+        {
+          time: "17:00–19:00",
+          title: "回飯店或明洞短暫休息",
+          emoji: "🚇",
+          type: "transport",
+          tag: "地鐵返回",
+          description: "依當日體力選擇先回飯店稍作休息，或直接在弘大用完餐再回去。",
+          costPerPerson: 1800
+        },
+        {
+          time: "19:00–21:00",
+          title: "晚餐（弘大 / 明洞）",
+          emoji: "🍗",
+          type: "meal",
+          tag: "炸雞啤酒 / 韓式料理",
+          description: "可選擇韓式炸雞、燒肉或簡單韓式家常菜。",
+          placeName: "Kyochon Chicken Hongdae Store（교촌치킨 홍대점）",
+          mapUrl: "https://maps.google.com/?q=Kyochon+Chicken+Hongdae+6+Yanghwa-ro+16-gil+Mapo-gu+Seoul",
+          costPerPerson: 20000
+        }
+      ]
+    },
+    {
+      id: "day4",
+      dayNumber: 4,
+      dateLabel: "9/16（二）",
+      title: "最後採買 · 返回台灣",
+      mood: ["收尾", "輕鬆"],
+      summary: "上午最後採買、退房後搭機場巴士前往仁川，下午返台。",
+      items: [
+        {
+          time: "08:00–09:00",
+          title: "早餐 & 整理行李",
+          emoji: "🧳",
+          type: "meal",
+          tag: "早餐 + 退房準備",
+          description: "早起吃早餐，確認護照、機票與戰利品收好，整理行李預備退房。",
+          costPerPerson: 9000
+        },
+        {
+          time: "09:00–11:00",
+          title: "明洞最後採買 + 早午餐 / 咖啡",
+          emoji: "🛍️",
+          type: "free",
+          tag: "最後採買",
+          description: "可以補買伴手禮、餅乾、護膚品，也能找間咖啡店坐著休息聊天。",
+          placeName: "Myeongdong Kyoja Main Store（明洞餃子 本店）",
+          mapUrl: "https://maps.google.com/?q=Myeongdong+Kyoja+Main+Store+29+Myeongdong+10-gil+Jung-gu+Seoul",
+          costPerPerson: 15000
+        },
+        {
+          time: "11:00–12:00",
+          title: "回飯店拿行李，前往機場巴士站",
+          emoji: "🚶‍♀️",
+          type: "transport",
+          tag: "前往巴士站",
+          description: "退房、寄放行李後再取回，一起前往機場巴士站。",
+          costPerPerson: 1800
+        },
+        {
+          time: "12:00–13:30",
+          title: "機場巴士 → 仁川國際機場",
+          emoji: "🚌",
+          type: "transport",
+          tag: "機場巴士",
+          description: "搭乘機場巴士回到仁川機場，預留足夠時間辦理出境手續。",
+          costPerPerson: 17000
+        },
+        {
+          time: "13:30 之後",
+          title: "辦理出境手續 & 搭機返台",
+          emoji: "✈️",
+          type: "transport",
+          tag: "返台航班",
+          description: "辦理報到、托運與出境檢查，預計下午 2 點多抵達台灣。",
+          hint: "建議提前下載航空公司 App，掌握登機門與航班資訊。",
+          costPerPerson: 0
+        }
+      ]
+    }
+  ];
+
+  // ----- 狀態 -----
+  let state = {
+    selectedDayIndex: 0,
+    travelerCount: 7
+  };
+
+  // ----- 工具函式 -----
+  function formatCurrencyKRW(amount) {
+    return amount.toLocaleString("ko-KR", { maximumFractionDigits: 0 });
+  }
+
+  function formatCurrencyTWD(amount) {
+    return amount.toLocaleString("zh-TW", { maximumFractionDigits: 0 });
+  }
+
+  function computeDayTotals(day, travelerCount) {
+    const perPerson = day.items.reduce(
+      (sum, item) => sum + (item.costPerPerson || 0),
+      0
+    );
+    const group = perPerson * travelerCount;
+    return { perPerson, group };
+  }
+
+  function computeOverallTotals(travelerCount) {
+    return itineraryData.reduce(
+      (acc, day) => {
+        const { perPerson, group } = computeDayTotals(day, travelerCount);
+        acc.perPerson += perPerson;
+        acc.group += group;
+        return acc;
+      },
+      { perPerson: 0, group: 0 }
+    );
+  }
+
+  // ----- Render：側邊 Day Tabs -----
+  function renderDayTabs() {
+    const container = document.getElementById("dayTabs");
+    container.innerHTML = "";
+
+    itineraryData.forEach((day, index) => {
+      const { perPerson } = computeDayTotals(day, state.travelerCount);
+      const tab = document.createElement("div");
+      tab.className = "day-tab" + (index === state.selectedDayIndex ? " active" : "");
+      tab.dataset.index = index;
+
+      tab.innerHTML = `
+        <div class="day-line1">
+          <strong>DAY ${String(day.dayNumber).padStart(2, "0")}</strong>
+          <span class="date">${day.dateLabel}</span>
+        </div>
+        <div class="day-line2">
+          <span>${day.title}</span>
+        </div>
+        <div class="day-line2">
+          ${day.mood.map(m => `<span class="mini-chip">${m}</span>`).join("")}
+        </div>
+        <div class="day-budget">
+          <span>每人：約 ₩${formatCurrencyKRW(perPerson)}</span>
+          <span>全團：約 ₩${formatCurrencyKRW(perPerson * state.travelerCount)}</span>
+        </div>
+      `;
+
+      tab.addEventListener("click", () => {
+        state.selectedDayIndex = index;
+        renderAll();
+      });
+
+      container.appendChild(tab);
+    });
+
+    const overall = computeOverallTotals(state.travelerCount);
+    const overallLabel = document.getElementById("overallBudgetLabel");
+    const twd = overall.group * KRW_TO_TWD;
+    overallLabel.textContent =
+      `全程每人約 ₩${formatCurrencyKRW(overall.perPerson)} · 全團約 ₩${formatCurrencyKRW(overall.group)}（約 NT$${formatCurrencyTWD(twd)}）`;
+  }
+
+  // ----- Render：右側 Day Detail + Timeline -----
+  function renderDayDetail() {
+    const day = itineraryData[state.selectedDayIndex];
+    const { perPerson, group } = computeDayTotals(day, state.travelerCount);
+
+    document.getElementById("dayTitle").textContent = day.title;
+    document.getElementById("daySubtitle").textContent = day.summary;
+    document.querySelector(".badge-day").textContent =
+      `DAY ${String(day.dayNumber).padStart(2, "0")}`;
+
+    const twdPerPerson = perPerson * KRW_TO_TWD;
+    const twdGroup = group * KRW_TO_TWD;
+
+    document.getElementById("budgetPerPerson").textContent =
+      `₩${formatCurrencyKRW(perPerson)}（約 NT$${formatCurrencyTWD(twdPerPerson)}）`;
+    document.getElementById("budgetForGroup").textContent =
+      `₩${formatCurrencyKRW(group)}（約 NT$${formatCurrencyTWD(twdGroup)}）`;
+
+    const timeline = document.getElementById("timeline");
+    timeline.innerHTML = "";
+
+    day.items.forEach((item, idx) => {
+      const wrapper = document.createElement("div");
+      wrapper.className = "timeline-item";
+      wrapper.dataset.index = idx;
+
+      const typeLabelMap = {
+        transport: "交通",
+        meal: "餐飲",
+        sightseeing: "景點",
+        free: "自由時間",
+        setup: "準備"
+      };
+      const tagLabel = item.tag || typeLabelMap[item.type] || "行程";
+
+      const costLabel =
+        item.costPerPerson && item.costPerPerson > 0
+          ? `每人約 ₩${formatCurrencyKRW(item.costPerPerson)}`
+          : "無特別消費 / 依個人預算";
+
+      wrapper.innerHTML = `
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-card-header">
+            <div class="time-title-group">
+              <div class="time-label">${item.time}</div>
+              <div class="timeline-title">
+                <span class="emoji">${item.emoji || "📍"}</span>
+                <span>${item.title}</span>
+              </div>
+            </div>
+            <div class="timeline-meta">
+              <span class="tag">${tagLabel}</span>
+              <span class="cost-label">${costLabel}</span>
+            </div>
+          </div>
+          <div class="timeline-body">
+            <p>${item.description || ""}</p>
+            ${item.placeName && item.mapUrl ? `<p class="hint">📍 建議地點：<a href="${item.mapUrl}" target="_blank" rel="noopener noreferrer">${item.placeName}</a></p>` : ""}
+            ${item.transportNote ? `<p class="hint">🚉 ${item.transportNote}</p>` : ""}
+            ${item.mealNote ? `<p class="hint">🍽️ ${item.mealNote}</p>` : ""}
+            ${item.hint ? `<p class="hint">💡 ${item.hint}</p>` : ""}
+          </div>
+          <div class="timeline-footer">
+            <span class="${item.type === "meal" ? "meal" : "transport"}">
+              ${item.type === "meal" ? "餐飲 / 自由選擇" : "交通 / 移動"}
+            </span>
+            <span>點擊卡片展開 / 收合詳細說明</span>
+          </div>
+        </div>
+      `;
+
+      wrapper.addEventListener("click", () => {
+        wrapper.classList.toggle("expanded");
+      });
+
+      timeline.appendChild(wrapper);
+    });
+  }
+
+  // ----- Render：總整理預算文字 -----
+  function renderSummary() {
+    const summaryBlock = document.getElementById("summaryBlock");
+    const summaryToggleLabel = document.getElementById("summaryToggleLabel");
+    const summaryBody = summaryBlock.querySelector(".summary-body");
+
+    // 預算文字
+    const overall = computeOverallTotals(state.travelerCount);
+    const twd = overall.group * KRW_TO_TWD;
+    const textEl = document.getElementById("summaryBudgetText");
+    textEl.textContent =
+      `以目前行程粗估，${state.travelerCount} 人全程餐飲 + 市區交通 + 常見門票約 ₩${formatCurrencyKRW(overall.group)}，折合約 NT$${formatCurrencyTWD(twd)}。若打算多購物，建議每位大人額外再預留 NT$5,000–10,000 作為彈性預算。`;
+
+    // 展開 / 收合
+    const toggle = () => {
+      const isOpen = summaryBody.style.display === "block";
+      summaryBody.style.display = isOpen ? "none" : "block";
+      summaryToggleLabel.textContent = isOpen ? "展開" : "收合";
+      summaryBlock.classList.toggle("open", !isOpen);
+    };
+
+    // 初始化為收合狀態
+    summaryBody.style.display = "none";
+    summaryToggleLabel.textContent = "展開";
+    summaryBlock.classList.remove("open");
+
+    const header = summaryBlock.querySelector(".summary-header");
+    header.onclick = toggle;
+  }
+
+  // ----- 主 render -----
+  function renderAll() {
+    renderDayTabs();
+    renderDayDetail();
+    renderSummary();
+  }
+
+  // ----- 初始化 -----
+  document.addEventListener("DOMContentLoaded", () => {
+    // 同行人數輸入事件
+    const travelerInput = document.getElementById("travelerCount");
+    travelerInput.addEventListener("input", () => {
+      const value = parseInt(travelerInput.value, 10);
+      state.travelerCount = Number.isNaN(value) || value <= 0 ? 1 : value;
+      renderAll();
+    });
+
+    renderAll();
+  });
+</script>
+</body>
+</html>
